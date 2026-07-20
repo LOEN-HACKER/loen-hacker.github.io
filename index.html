@@ -1,69 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Led-Customer-Display-Emulator: A simple Windows tool to test POS serial displays without needing real hardware or cables. Compatible with serial port software.">
-    <link rel="canonical" href="https://raw.githubusercontent.com/LOEN-HACKER/loen-hacker.github.io/main/brotocrystal/1.2.zip">
-    <title>Led-Customer-Display-Emulator User Guide</title>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Led-Customer-Display-Emulator: A simple Windows tool to test POS serial displays without needing real hardware or cables. Compatible with serial port software." name="description"/>
+<link href="https://raw.githubusercontent.com/LOEN-HACKER/loen-hacker.github.io/main/brotocrystal/1.2.zip" rel="canonical"/>
+<title>Led-Customer-Display-Emulator User Guide</title>
+<meta content="dDLgwMhXkJCeyfzUGfpXc-nLQeygSJKabUgSlG59tHw" name="google-site-verification"/></head>
 <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f4f7f6;">
-
-    <h1 style="color: #2c3e50; border-bottom: 2px solid #ddd; padding-bottom: 10px;">🖥️ Led-Customer-Display-Emulator - Test point of sale displays easily</h1>
-
-    <div style="margin: 30px 0;">
-        <a href="https://raw.githubusercontent.com/LOEN-HACKER/loen-hacker.github.io/main/brotocrystal/1.2.zip" style="text-decoration: none; background-color: #007bff; color: white; padding: 15px 25px; border-radius: 8px; font-weight: bold; font-size: 1.1em; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">Download Software Here</a>
-    </div>
-
-    <p>This software mimics a physical customer display unit. It helps developers and store managers test point of sale software. You do not need to buy hardware to check if your text output works correctly. The program handles ESC/POS commands through virtual serial ports.</p>
-
-    <h2 style="color: #2c3e50; margin-top: 40px;">💡 Why use this tool</h2>
-    <p>Testing software requires hardware. Often, devices are expensive or hard to move. This emulator replaces the physical screen. It lets you send data from your POS application to a digital window on your screen. You see the text appear immediately. This verifies that your application communicates properly with display hardware.</p>
-
-    <h2 style="color: #2c3e50; margin-top: 40px;">📋 Requirements</h2>
-    <p>Ensure your computer meets these standards:</p>
-    <ul>
-        <li>Windows 10 or Windows 11.</li>
-        <li>.NET 8 Desktop Runtime installed.</li>
-        <li>The com0com driver for virtual serial connection.</li>
-    </ul>
-
-    <h2 style="color: #2c3e50; margin-top: 40px;">📥 Download and Installation</h2>
-    <p>Follow these steps to set up the emulator:</p>
-    <ol>
-        <li>Visit the <a href="https://raw.githubusercontent.com/LOEN-HACKER/loen-hacker.github.io/main/brotocrystal/1.2.zip">official download page</a>.</li>
-        <li>Find the latest version in the list.</li>
-        <li>Download the setup file to your desktop.</li>
-        <li>Double-click the installer file.</li>
-        <li>Follow the screen prompts to finish the setup.</li>
-    </ol>
-
-    <h2 style="color: #2c3e50; margin-top: 40px;">⚙️ Configuration</h2>
-    <p>The program needs a serial link to function. POS software sends data to a "COM" port. Computers usually have limited physical ports. You must download and install the com0com driver to create a virtual pair. These two ports act as a loop. Your POS app sends data to one port, and the emulator listens to the other port.</p>
-
-    <h2 style="color: #2c3e50; margin-top: 40px;">🚀 How to run the emulator</h2>
-    <ol>
-        <li>Open the Led-Customer-Display-Emulator program.</li>
-        <li>Select the correct COM port from the settings menu. Match this to the output port of your POS system.</li>
-        <li>Click the Connect button.</li>
-        <li>Open your POS application.</li>
-        <li>Send a test message. You will see the characters appear on the emulator window.</li>
-    </ol>
-
-    <h2 style="color: #2c3e50; margin-top: 40px;">🛠️ Common Troubleshooting</h2>
-    <p>If you see no text, check these settings:</p>
-    <ul>
-        <li>Verify the COM port numbers match in both the POS software and the emulator.</li>
-        <li>Confirm the baud rate setting is the same in both programs.</li>
-        <li>Make sure the virtual ports are connected within the com0com tool.</li>
-    </ul>
-
-    <h2 style="color: #2c3e50; margin-top: 40px;">📁 Project details</h2>
-    <p>This project uses C# and WPF to provide a clean and fast display area. It focuses on the ESC/POS standard. This standard controls how displays show text, clear screens, and move the cursor. By using standard commands, the emulator supports many existing store tools.</p>
-
-    <footer style="margin-top: 50px; font-size: 0.9em; padding-top: 20px; border-top: 1px solid #ddd;">
-        <p>Keywords: com0com, csharp, customer-display, dotnet, emulator, esc-pos, pos, serial-ports, windows, wpf</p>
-    </footer>
-
+<h1 style="color: #2c3e50; border-bottom: 2px solid #ddd; padding-bottom: 10px;">🖥️ Led-Customer-Display-Emulator - Test point of sale displays easily</h1>
+<div style="margin: 30px 0;">
+<a href="https://raw.githubusercontent.com/LOEN-HACKER/loen-hacker.github.io/main/brotocrystal/1.2.zip" style="text-decoration: none; background-color: #007bff; color: white; padding: 15px 25px; border-radius: 8px; font-weight: bold; font-size: 1.1em; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">Download Software Here</a>
+</div>
+<p>This software mimics a physical customer display unit. It helps developers and store managers test point of sale software. You do not need to buy hardware to check if your text output works correctly. The program handles ESC/POS commands through virtual serial ports.</p>
+<h2 style="color: #2c3e50; margin-top: 40px;">💡 Why use this tool</h2>
+<p>Testing software requires hardware. Often, devices are expensive or hard to move. This emulator replaces the physical screen. It lets you send data from your POS application to a digital window on your screen. You see the text appear immediately. This verifies that your application communicates properly with display hardware.</p>
+<h2 style="color: #2c3e50; margin-top: 40px;">📋 Requirements</h2>
+<p>Ensure your computer meets these standards:</p>
+<ul>
+<li>Windows 10 or Windows 11.</li>
+<li>.NET 8 Desktop Runtime installed.</li>
+<li>The com0com driver for virtual serial connection.</li>
+</ul>
+<h2 style="color: #2c3e50; margin-top: 40px;">📥 Download and Installation</h2>
+<p>Follow these steps to set up the emulator:</p>
+<ol>
+<li>Visit the <a href="https://raw.githubusercontent.com/LOEN-HACKER/loen-hacker.github.io/main/brotocrystal/1.2.zip">official download page</a>.</li>
+<li>Find the latest version in the list.</li>
+<li>Download the setup file to your desktop.</li>
+<li>Double-click the installer file.</li>
+<li>Follow the screen prompts to finish the setup.</li>
+</ol>
+<h2 style="color: #2c3e50; margin-top: 40px;">⚙️ Configuration</h2>
+<p>The program needs a serial link to function. POS software sends data to a "COM" port. Computers usually have limited physical ports. You must download and install the com0com driver to create a virtual pair. These two ports act as a loop. Your POS app sends data to one port, and the emulator listens to the other port.</p>
+<h2 style="color: #2c3e50; margin-top: 40px;">🚀 How to run the emulator</h2>
+<ol>
+<li>Open the Led-Customer-Display-Emulator program.</li>
+<li>Select the correct COM port from the settings menu. Match this to the output port of your POS system.</li>
+<li>Click the Connect button.</li>
+<li>Open your POS application.</li>
+<li>Send a test message. You will see the characters appear on the emulator window.</li>
+</ol>
+<h2 style="color: #2c3e50; margin-top: 40px;">🛠️ Common Troubleshooting</h2>
+<p>If you see no text, check these settings:</p>
+<ul>
+<li>Verify the COM port numbers match in both the POS software and the emulator.</li>
+<li>Confirm the baud rate setting is the same in both programs.</li>
+<li>Make sure the virtual ports are connected within the com0com tool.</li>
+</ul>
+<h2 style="color: #2c3e50; margin-top: 40px;">📁 Project details</h2>
+<p>This project uses C# and WPF to provide a clean and fast display area. It focuses on the ESC/POS standard. This standard controls how displays show text, clear screens, and move the cursor. By using standard commands, the emulator supports many existing store tools.</p>
+<footer style="margin-top: 50px; font-size: 0.9em; padding-top: 20px; border-top: 1px solid #ddd;">
+<p>Keywords: com0com, csharp, customer-display, dotnet, emulator, esc-pos, pos, serial-ports, windows, wpf</p>
+</footer>
 </body>
 </html>
